@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /demo-taller/
+Disallow: /demo-taller-v2/
+Disallow: /demo-restaurante/
+Disallow: /demo-clinica/
+
+Sitemap: https://SLIPSTREAM_URL/sitemap.xml
