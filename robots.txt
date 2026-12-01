@@ -5,4 +5,4 @@ Disallow: /demo-taller-v2/
 Disallow: /demo-restaurante/
 Disallow: /demo-clinica/
 
-Sitemap: https://SLIPSTREAM_URL/sitemap.xml
+Sitemap: https://slipstream-web-6ta.pages.dev/sitemap.xml
