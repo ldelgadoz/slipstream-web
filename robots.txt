@@ -4,5 +4,6 @@ Disallow: /demo-taller/
 Disallow: /demo-taller-v2/
 Disallow: /demo-restaurante/
 Disallow: /demo-clinica/
+Disallow: /demo-neumaticos-manolo/
 
 Sitemap: https://slipstream-web-6ta.pages.dev/sitemap.xml

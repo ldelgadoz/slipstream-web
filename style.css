@@ -251,3 +251,17 @@ footer { border-top: 1px solid var(--card-border); padding: 44px 0; text-align: 
   *, *::before, *::after { animation: none !important; transition-duration: 0.001ms !important; }
   .js .reveal { opacity: 1; transform: none; }
 }
+
+/* ---------- PÁGINA DE PROYECTOS ---------- */
+.page-head { padding: 90px 0 30px; text-align: center; }
+.page-head h1 { font-size: clamp(2rem, 4.4vw, 3.2rem); margin-bottom: 14px; }
+.page-head p { color: var(--text-muted); max-width: 620px; margin: 0 auto; }
+.entries { padding-top: 40px; }
+.entry { max-width: 1060px; margin: 0 auto 48px; }
+.entry-head { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; color: var(--text-muted); font-size: 0.9rem; }
+.entry h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); margin-bottom: 14px; }
+.entry > p { color: var(--text-muted); max-width: 720px; margin-bottom: 14px; }
+.entry .demo-card { margin-top: 26px; }
+.entries-more { text-align: center; color: var(--text-muted); }
+.entries-more a { color: var(--accent); }
+.nav-links a[aria-current="page"] { color: var(--text-main); }
