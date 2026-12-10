@@ -31,6 +31,7 @@ La idea es que sean rápidas, que se vean bien en el móvil y que te acaben escr
 | `demo-clinica/` | Clínica dental: inicio, tratamientos, equipo, preguntas frecuentes y cita |
 | `demo-taller/` | Taller mecánico en verde lima, con animaciones |
 | `demo-taller-v2/` | Segunda versión del taller en rojo, con scroll horizontal y coche en SVG |
+| `demo-neumaticos-manolo/` | Neumáticos Manolo (Alcalá de Henares): inicio, neumáticos, catálogo de llantas, renting y contacto, en negro, amarillo y naranja |
 
 Los textos, opiniones, teléfonos y números de las demos son **de ejemplo**. Se cambian por los datos reales de cada cliente.
 
@@ -51,6 +52,8 @@ Los textos, opiniones, teléfonos y números de las demos son **de ejemplo**. Se
 ├── demo-clinica/       # Demo de clínica dental
 ├── demo-taller/        # Demo de taller (verde lima)
 ├── demo-taller-v2/     # Demo de taller (rojo, animada)
+├── demo-neumaticos-manolo/ # Demo de Neumáticos Manolo (multipágina)
+├── proyectos.html      # Entradas con lo último que he creado
 └── README.md
 ```
 
