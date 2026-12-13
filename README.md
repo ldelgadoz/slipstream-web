@@ -54,6 +54,7 @@ Los textos, opiniones, teléfonos y números de las demos son **de ejemplo**. Se
 ├── demo-taller/        # Demo de taller (verde lima)
 ├── demo-taller-v2/     # Demo de taller (rojo, animada)
 ├── demo-neumaticos-manolo/ # Demo de Neumáticos Manolo (multipágina)
+├── contacto.html       # Formulario de contacto
 ├── proyectos.html      # Entradas con lo último que he creado
 └── README.md
 ```

@@ -210,7 +210,7 @@ section { padding: 90px 0; }
 
 /* ---------- CONTACTO ---------- */
 .contact-container { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; background: radial-gradient(80% 100% at 0% 0%, rgba(147, 51, 234, 0.14), transparent 60%), var(--card-bg); border: 1px solid var(--card-border); padding: 52px; border-radius: 24px; box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5); }
-.contact-info h2 { font-size: clamp(1.8rem, 3vw, 2.3rem); margin-bottom: 16px; }
+.contact-info h1, .contact-info h2 { font-size: clamp(1.8rem, 3vw, 2.3rem); margin-bottom: 16px; }
 .contact-info > p { color: var(--text-muted); margin-bottom: 30px; }
 .direct-contact { display: flex; flex-direction: column; gap: 20px; }
 .contact-item { display: flex; gap: 14px; align-items: flex-start; }
