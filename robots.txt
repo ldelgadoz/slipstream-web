@@ -6,4 +6,4 @@ Disallow: /demo-restaurante/
 Disallow: /demo-clinica/
 Disallow: /demo-neumaticos-manolo/
 
-Sitemap: https://slipstream-web-6ta.pages.dev/sitemap.xml
+Sitemap: https://slipstreamwebs.com/sitemap.xml
