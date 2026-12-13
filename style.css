@@ -201,6 +201,27 @@ section { padding: 90px 0; }
 .cta-band h2 { font-size: clamp(1.7rem, 3vw, 2.3rem); margin-bottom: 12px; }
 .cta-band p { color: var(--text-muted); max-width: 540px; margin: 0 auto 28px; }
 
+.btn svg { flex: none; }
+.cta-actions { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+.contact-cta { margin-bottom: 28px; }
+
+/* ---------- PÁGINAS LEGALES ---------- */
+.legal { max-width: 800px; margin: 0 auto; padding-bottom: 40px; }
+.legal h2 { font-size: 1.35rem; margin: 40px 0 12px; }
+.legal p, .legal li { color: var(--text-soft); font-size: 0.98rem; margin-bottom: 12px; }
+.legal ul { padding-left: 22px; margin-bottom: 12px; }
+.legal a { color: var(--accent); }
+.legal-data { list-style: none; padding: 0 !important; background: var(--card-bg); border: 1px solid var(--card-border); border-radius: var(--radius); }
+.legal-data li { display: flex; gap: 12px; padding: 14px 20px; margin: 0 !important; border-bottom: 1px solid var(--card-border); }
+.legal-data li:last-child { border-bottom: 0; }
+.legal-data strong { flex: 0 0 150px; color: var(--text-main); font-weight: 600; }
+.legal-updated { color: var(--text-muted) !important; font-size: 0.85rem !important; }
+.pending { background: rgba(250, 204, 21, 0.14); color: #fde68a; border: 1px dashed rgba(250, 204, 21, 0.5); padding: 1px 8px; border-radius: 6px; }
+.footer-legal { margin-top: 4px; font-size: 0.85rem !important; }
+.footer-legal a { color: var(--text-muted); text-decoration: none; }
+.footer-legal a:hover { color: var(--accent); }
+@media (max-width: 560px) { .legal-data li { flex-direction: column; gap: 2px; } .legal-data strong { flex: none; } }
+
 /* ---------- PROCESO ---------- */
 .steps-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; counter-reset: s; }
 .step { background: var(--card-bg); border: 1px solid var(--card-border); padding: 32px; border-radius: var(--radius); position: relative; overflow: hidden; }
