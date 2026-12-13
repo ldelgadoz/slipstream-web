@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="img/slipstream_simbolo_sin_texto.png" alt="Logo de Slipstream Web's" width="180">
+  <img src="img/slipstream_logo.png" alt="Logo de Slipstream Webs" width="180">
 </p>
 
-<h1 align="center">Slipstream Web's</h1>
+<h1 align="center">Slipstream Webs</h1>
 
 <p align="center">
   Mi landing para ofrecer webs a negocios locales de Alcalá de Henares y alrededores 
@@ -46,6 +46,7 @@ Los textos, opiniones, teléfonos y números de las demos son **de ejemplo**. Se
 
 ```
 ├── index.html          # Landing principal
+├── servicios/          # Índice de servicios + una página por servicio
 ├── style.css           # Estilos de la landing
 ├── img/                # Logo y símbolo de Slipstream
 ├── demo-restaurante/   # Demo de restaurante
